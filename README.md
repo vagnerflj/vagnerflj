@@ -40,10 +40,8 @@
 <!-- GHOST ANIMATION -->
 <p align="center">
   <img
+    src="https://github.com/user-attachments/assets/27059bba-38d3-4aaa-a62b-8884281186de"
     width="163"
-    height="200"
-    src="https://media.tenor.com/c6YiNkNxifgAAA Aj/ghost.gif"
     alt="Ghost animation"
   />
 </p>
-
