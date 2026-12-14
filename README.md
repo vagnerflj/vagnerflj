@@ -36,12 +36,3 @@
 <p align="center">
   <sub>Building the future, one commit at a time.</sub>
 </p>
-
-<!-- GHOST ANIMATION -->
-<p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/27059bba-38d3-4aaa-a62b-8884281186de"
-    width="163"
-    alt="Ghost animation"
-  />
-</p>
