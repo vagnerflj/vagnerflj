@@ -36,3 +36,6 @@
 <p align="center">
   <sub>Building the future, one commit at a time.</sub>
 </p>
+
+[<img width="163" height="200" alt="image" src="https://github.com/user-attachments/assets/27059bba-38d3-4aaa-a62b-8884281186de" />](https://camo.githubusercontent.com/a6202f2f40fa4233ce7dd036d7ac92ce208309d5cd0ee33d23eb3d902f419a13/68747470733a2f2f6d656469612e74656e6f722e636f6d2f633659694e6b4e78696667414141416a2f67686f73742e6769662e676966)
+
